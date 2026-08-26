@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/01.Scenes/01.Intro.unity
+    guid: b0f40791278fd4b41996da571bd85435
+  - enabled: 1
+    path: Assets/01.Scenes/02.Main.unity
+    guid: f10103987db390b49905f1d145f9f710
+  - enabled: 1
+    path: Assets/01.Scenes/02-1.Main.unity
+    guid: 136b1775430232b45a81cae2be2039a8
+  - enabled: 1
+    path: Assets/01.Scenes/03.InnerCore.unity
+    guid: 5eae0ebdc47b6d54cb17df65b78a90d8
+  - enabled: 1
+    path: Assets/01.Scenes/04.OuterCore.unity
+    guid: f5ab728ed3f4c2843b91ba3582986250
+  - enabled: 1
+    path: Assets/01.Scenes/05.Mantle.unity
+    guid: 7c84362ecfb85c6468a3d092b084015e
+  - enabled: 1
+    path: Assets/01.Scenes/06.CCrust.unity
+    guid: 596bb14581afbbd41bb607e823c45c9c
+  - enabled: 1
+    path: Assets/01.Scenes/07.Crust.unity
+    guid: 62011139cdd8ade43a6b409f6938192d
+  - enabled: 1
+    path: Assets/01.Scenes/08.Volcano.unity
+    guid: 87f9b672efeb14d4ba40b08873cf4b43
+  - enabled: 1
+    path: Assets/01.Scenes/09.Drilling.unity
+    guid: c3d46eab293f8d64aaa7a4ba0a9c65de
+  - enabled: 1
+    path: Assets/01.Scenes/10.Quiz.unity
+    guid: 91b001730d15a824eb241c0e1ca78120
+  - enabled: 1
+    path: Assets/01.Scenes/10_1.Quiz.unity
+    guid: 2e8f83e7459c48c4f8475bd73446cf81
+  - enabled: 1
+    path: Assets/01.Scenes/10_2.Quiz.unity
+    guid: 89240f26c437ce24985a7baaf9caec65
+  - enabled: 1
+    path: Assets/01.Scenes/10_3.Quiz.unity
+    guid: 3f8231d84c27ed1499e9f666006d036b
+  - enabled: 1
+    path: Assets/01.Scenes/10_4.Quiz.unity
+    guid: 61e42f22280a34548aa60bbe6ab6cfef
+  - enabled: 1
+    path: Assets/01.Scenes/10_5.Quiz.unity
+    guid: 8b2059005e8630e428d5e4602316c77b
+  m_configObjects: {}
